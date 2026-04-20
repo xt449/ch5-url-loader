@@ -1,0 +1,10 @@
+<!doctype html>
+<html style="background-color:black;color:white;">
+<script defer>
+	const url = "http://172.16.0.2:50080/";
+	const doFetch = async () => fetch(url, { mode: "no-cors" }).catch(() => new Promise((resolve) => setTimeout(resolve, 1_000)).then(doFetch));
+	doFetch().then(() => window.location.replace(url));
+	window.addEventListener("load", () => document.getElementById("url-display").innerText = url);
+</script>
+<body><center><h1>Loading <span id="url-display"></span>...</h1></center></body>
+</html>
