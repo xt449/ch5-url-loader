@@ -6,8 +6,10 @@
 		"build": "ch5-cli archive -p url-loader -d src -o out",
 		"upload": "ch5-cli deploy ./out/url-loader.ch5z -H 172.16.2.4 -t touchscreen -p"
 	},
-	"dependencies": {
-		"@crestron/ch5-utilities-cli": "^2.0.0",
+	"devDependencies": {
+		"@crestron/ch5-utilities-cli": "^2.0.0"
+	},
+	"overrides": {
 		"ssh2": "^1.17.0",
 		"ssh2-sftp-client": "^12.1.1"
 	}
